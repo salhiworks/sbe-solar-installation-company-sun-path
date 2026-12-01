@@ -1,0 +1,422 @@
+{
+  "about": "Provenance of every bundled photograph of solar-installation-company-sun-path: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/solar-installation-company-sun-path/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-27",
+  "originals": [
+    {
+      "master": "pexels-17762230.jpg",
+      "source": "pexels",
+      "pexelsId": 17762230,
+      "page": "https://www.pexels.com/photo/solar-panels-on-house-roof-17762230/",
+      "photographer": "Budget Bizar",
+      "photographerProfile": "https://www.pexels.com/@budget-bizar-92378004/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/17762230/pexels-photo-17762230.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5421,
+      "height": 3614,
+      "sha256": "fee1ffc01416c20403f25938b4a7ce36904bdde4a8c3d86a196b147bff9a2e05",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-roof",
+          "crop": {
+            "left": 1800,
+            "top": 0,
+            "width": 3614,
+            "height": 3614
+          },
+          "retouch": [],
+          "alt": "Rows of blue solar panels on a pitched, red-tiled house roof against a clear sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9875423.jpg",
+      "source": "pexels",
+      "pexelsId": 9875423,
+      "page": "https://www.pexels.com/photo/industry-house-roof-technology-9875423/",
+      "photographer": "Kindel Media",
+      "photographerProfile": "https://www.pexels.com/@kindelmedia/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9875423/pexels-photo-9875423.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5184,
+      "height": 3888,
+      "sha256": "9f8fddff3c746a7433713f7e8afc55aa8afd8ed3d7e76914f069650026f29d07",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-panels",
+          "crop": null,
+          "retouch": [],
+          "alt": "Gloved hands fitting a solar panel onto a tiled roof in bright sunshine."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36085816.jpg",
+      "source": "pexels",
+      "pexelsId": 36085816,
+      "page": "https://www.pexels.com/photo/electrician-working-on-solar-battery-installation-36085816/",
+      "photographer": "Elite Power Group",
+      "photographerProfile": "https://www.pexels.com/@elite-power-group-661996115/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36085816/pexels-photo-36085816.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6295,
+      "height": 4197,
+      "sha256": "915a7509349addd8bdd4ed4d5491d9e0d9c176c85c5f01b45b72990cf7d10495",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-battery",
+          "crop": {
+            "left": 380,
+            "top": 0,
+            "width": 3330,
+            "height": 4197
+          },
+          "retouch": [],
+          "alt": "An electrician running cables down a brick garage wall above a white wall-mounted unit."
+        }
+      ]
+    },
+    {
+      "master": "pexels-37576219.jpg",
+      "source": "pexels",
+      "pexelsId": 37576219,
+      "page": "https://www.pexels.com/photo/electric-vehicle-charging-close-up-in-sunlight-37576219/",
+      "photographer": "Giant Asparagus",
+      "photographerProfile": "https://www.pexels.com/@giantasparagus/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/37576219/pexels-photo-37576219.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5184,
+      "height": 3888,
+      "sha256": "c4960d516b9968fb5162bcc18071eebdf17851f40fa6b0d86543b993dd8b5227",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-ev",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5184,
+            "height": 3110
+          },
+          "retouch": [
+            {
+              "left": 2990,
+              "top": 2030,
+              "width": 450,
+              "height": 240,
+              "blur": 8,
+              "why": "a small printed label inside the charging port"
+            }
+          ],
+          "alt": "A charging connector plugged into the open charging port of a white car, its cable running up out of the frame."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9799706.jpg",
+      "source": "pexels",
+      "pexelsId": 9799706,
+      "page": "https://www.pexels.com/photo/close-up-shot-of-solar-panels-9799706/",
+      "photographer": "Kindel Media",
+      "photographerProfile": "https://www.pexels.com/@kindelmedia/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9799706/pexels-photo-9799706.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4032,
+      "height": 3024,
+      "sha256": "1db268ddcfdc7088063e9d2bcb2a2544590a586e8c79a30d8a1fa0837b705b12",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-flat",
+          "crop": null,
+          "retouch": [],
+          "alt": "An array of solar panels laid out across a flat roof, seen close up from one corner."
+        }
+      ]
+    },
+    {
+      "master": "pexels-35138694.jpg",
+      "source": "pexels",
+      "pexelsId": 35138694,
+      "page": "https://www.pexels.com/photo/technician-measuring-electrical-panel-voltage-outdoors-35138694/",
+      "photographer": "Dustin Pengelly",
+      "photographerProfile": "https://www.pexels.com/@dustin-pengelly-2158073351/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/35138694/pexels-photo-35138694.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4284,
+      "height": 5712,
+      "sha256": "2bc560900e0873d25ba7b7fe78801b5c0026fdbcb3d99f1dde1efeaeca4248d3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-checks",
+          "crop": {
+            "left": 0,
+            "top": 2700,
+            "width": 4284,
+            "height": 3012
+          },
+          "retouch": [
+            {
+              "left": 2400,
+              "top": 3300,
+              "width": 560,
+              "height": 420,
+              "blur": 8,
+              "why": "the meter maker's name"
+            }
+          ],
+          "alt": "A gloved hand holding a clamp meter in front of the fuses and busbars of an electrical cabinet."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10268580.jpg",
+      "source": "pexels",
+      "pexelsId": 10268580,
+      "page": "https://www.pexels.com/photo/owl-perching-on-solar-panel-roof-10268580/",
+      "photographer": "Erik Karits",
+      "photographerProfile": "https://www.pexels.com/@erik-karits-2093459/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10268580/pexels-photo-10268580.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6352,
+      "height": 4235,
+      "sha256": "6e4aad24e6135085cde554068b6ce6fc8b79835312e4e4d4cab8082b2236eedd",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-birds",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bird perched on the top edge of a solar panel against an evening sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6040783.jpg",
+      "source": "pexels",
+      "pexelsId": 6040783,
+      "page": "https://www.pexels.com/photo/man-installing-solar-panels-6040783/",
+      "photographer": "William Mead",
+      "photographerProfile": "https://www.pexels.com/@william-mead-106275/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6040783/pexels-photo-6040783.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4032,
+      "height": 3024,
+      "sha256": "358717f82bd7708ee663311bc0b62fdb8e88522d9a86af79a5a17538320113de",
+      "generated": false,
+      "uses": [
+        {
+          "id": "about-installer",
+          "crop": null,
+          "retouch": [],
+          "alt": "An installer standing on a tiled roof beside a row of black solar panels being fitted."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6233727.jpg",
+      "source": "pexels",
+      "pexelsId": 6233727,
+      "page": "https://www.pexels.com/photo/houses-with-solar-panels-on-roofs-6233727/",
+      "photographer": "Marianne Rixhon",
+      "photographerProfile": "https://www.pexels.com/@marianne-rixhon-10955129/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6233727/pexels-photo-6233727.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "16d7354969e2efe5d46a2baa5ab65e78a83a23b8cab033242755ffae95116f07",
+      "generated": false,
+      "uses": [
+        {
+          "id": "areas-rooftops",
+          "crop": {
+            "left": 0,
+            "top": 1429,
+            "width": 6000,
+            "height": 2571
+          },
+          "retouch": [],
+          "alt": "Roofs of neighbouring houses with solar panels, chimneys and a gable, lit by low evening sun."
+        }
+      ]
+    },
+    {
+      "master": "pexels-356049.jpg",
+      "source": "pexels",
+      "pexelsId": 356049,
+      "page": "https://www.pexels.com/photo/solar-panel-356049/",
+      "photographer": "Pixabay",
+      "photographerProfile": "https://www.pexels.com/@pixabay/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/356049/pexels-photo-356049.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3500,
+      "height": 2325,
+      "sha256": "ddf2ec0e0f5d5ca05fcd9953d642fa19461eb30e0827370e2ed358fb2196a2e1",
+      "generated": false,
+      "uses": [
+        {
+          "id": "cells-texture",
+          "crop": null,
+          "retouch": [],
+          "alt": "The blue cells and silver frames of solar panels, close up."
+        }
+      ]
+    },
+    {
+      "master": "pexels-17965455.jpg",
+      "source": "pexels",
+      "pexelsId": 17965455,
+      "page": "https://www.pexels.com/photo/close-up-of-solar-panels-on-a-roof-of-a-house-17965455/",
+      "photographer": "Vladimir Srajber",
+      "photographerProfile": "https://www.pexels.com/@vladimirsrajber/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/17965455/pexels-photo-17965455.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7780,
+      "height": 5192,
+      "sha256": "7bf51dc0eba8c56eb77f01eb3571f6d07b1693c5ab95c85a59053695f8d58002",
+      "generated": false,
+      "uses": [
+        {
+          "id": "job-tiled-roof",
+          "crop": null,
+          "retouch": [],
+          "alt": "Black solar panels on mounting rails across an orange clay-tiled roof, with leaves in the corner."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9875419.jpg",
+      "source": "pexels",
+      "pexelsId": 9875419,
+      "page": "https://www.pexels.com/photo/a-man-installing-a-solar-panel-on-the-roof-9875419/",
+      "photographer": "Kindel Media",
+      "photographerProfile": "https://www.pexels.com/@kindelmedia/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9875419/pexels-photo-9875419.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3439,
+      "height": 4585,
+      "sha256": "6cd9d496ed7280cff39b04d470bc1183e71df1fbdf0dc32f974d6338771294c3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "job-fitting",
+          "crop": {
+            "left": 0,
+            "top": 2280,
+            "width": 3439,
+            "height": 2305
+          },
+          "retouch": [],
+          "alt": "A gloved hand steadying a solar panel as it is set down on a tiled roof below a window."
+        }
+      ]
+    },
+    {
+      "master": "pexels-30440447.jpg",
+      "source": "pexels",
+      "pexelsId": 30440447,
+      "page": "https://www.pexels.com/photo/efficient-rooftop-solar-panel-installation-30440447/",
+      "photographer": "Budget Bizar",
+      "photographerProfile": "https://www.pexels.com/@budget-bizar-92378004/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/30440447/pexels-photo-30440447.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5666,
+      "height": 3777,
+      "sha256": "48037818aa3d02c0718f8fa6b4f359d2db83a6dd71b3da12d12a85d07aaaa670",
+      "generated": false,
+      "uses": [
+        {
+          "id": "job-dormers",
+          "crop": null,
+          "retouch": [],
+          "alt": "Solar panels laid out around roof windows on neighbouring orange-tiled roofs."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16427010.jpg",
+      "source": "pexels",
+      "pexelsId": 16427010,
+      "page": "https://www.pexels.com/photo/solar-panels-on-buildings-roofs-16427010/",
+      "photographer": "Budget Bizar",
+      "photographerProfile": "https://www.pexels.com/@budget-bizar-92378004/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16427010/pexels-photo-16427010.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5121,
+      "height": 3354,
+      "sha256": "47917cc94cbbbc4dd47230bf3795aa28d3bda64a13b7bd67cfdcfb7a7de1a87e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "job-row",
+          "crop": null,
+          "retouch": [],
+          "alt": "Steep gabled roofs of a row of houses, each covered with black solar panels, under a blue sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9729882.jpg",
+      "source": "pexels",
+      "pexelsId": 9729882,
+      "page": "https://www.pexels.com/photo/solar-pannels-on-roof-of-old-building-9729882/",
+      "photographer": "Centre for Ageing Better",
+      "photographerProfile": "https://www.pexels.com/@centre-for-ageing-better-55954677/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9729882/pexels-photo-9729882.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5371,
+      "height": 3563,
+      "sha256": "1f38254c5978d91413c08613444d8cc39baf1a74670b28dc13edd75b0c6c1557",
+      "generated": false,
+      "uses": [
+        {
+          "id": "job-brick-house",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two groups of solar panels on the grey slate-effect roof of a red-brick house."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9875445.jpg",
+      "source": "pexels",
+      "pexelsId": 9875445,
+      "page": "https://www.pexels.com/photo/a-solar-panel-on-roof-tiles-9875445/",
+      "photographer": "Kindel Media",
+      "photographerProfile": "https://www.pexels.com/@kindelmedia/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9875445/pexels-photo-9875445.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5184,
+      "height": 3888,
+      "sha256": "a3cf187f0a01fe5218bb91b24187165ebddb1b93797abd51fc1a8cbb768dfa8f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "job-close-up",
+          "crop": null,
+          "retouch": [],
+          "alt": "A single solar panel resting on curved terracotta roof tiles, close up."
+        }
+      ]
+    }
+  ]
+}
